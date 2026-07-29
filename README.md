@@ -24,21 +24,32 @@ Outside of work I run **[CodeMosaic](https://youtube.com/@YOUR_CHANNEL)** — a 
 ## Stack
 
 ```yaml
-Languages:    Python · TypeScript · JavaScript
+Languages:       Python · TypeScript · JavaScript · SQL · Cypher (Neo4j)
 
-Backend:      FastAPI · Django REST Framework · Node.js
-              Celery · Apache Airflow · Redis (Pub/Sub · Producer/Consumer)
+Backend:         FastAPI · Django REST Framework · Node.js / Express
+                 Celery · Apache Airflow · Redis (Pub/Sub · Producer/Consumer)
 
-Frontend:     Next.js 15 · React · Atomic Design
+Frontend:        Next.js 15 · React · Atomic Design · TanStack Query · Tailwind CSS
 
-Databases:    PostgreSQL · MSSQL · MongoDB · Neo4j
+Databases:       PostgreSQL · SQL Server (MSSQL) · MongoDB · Neo4j (Graph)
+                 Neomodel ORM · SQLAlchemy / Alembic
 
-Cloud:        Azure (Blob Storage · Data Factory · ACS · Entra ID)
-              AWS (Textract) · OVHcloud · Coolify · Docker
+Data Eng:        Apache Airflow · Azure Data Factory · Azure Blob Storage
+                 ETL/ELT Pipelines · APScheduler · Pydantic Validation
 
-Data & AI:    ETL Pipelines · Geospatial Ingestion · OpenRouter LLM
+Cloud & DevOps:  Azure (Blob Storage · Data Factory · ACS · Entra ID · Pipelines)
+                 AWS (S3 · Textract · Comprehend · RabbitMQ)
+                 OVHCloud · Coolify · Docker / Docker Compose · CI/CD
 
-Integrations: Microsoft Graph API · Google Maps API · Azure Communication Services · Claude SDK
+ML:              XGBoost · Random Forest · Decision Trees · SVM · KNN · Naive Bayes
+                 K-Means · Hierarchical Clustering · PCA
+
+AI / LLM:        Anthropic SDK · OpenAI API · OpenRouter · Prompt Engineering
+                 LLM Pipelines · Embeddings · Conversational AI
+
+Integrations:    Microsoft Graph API · Google Maps API
+                 Azure Communication Services · Claude SDK · OpenAI API
+
 ```
 
 ---
